@@ -39,7 +39,7 @@
   "TPE/TPE/2026-12-01/2026-12-16/round-trip": 836,
   "TPE/TPE/2026-12-01/2026-12-18/round-trip": 928,
   "TPE/TPE/2026-12-03/2026-12-29/round-trip": 1152,
-  "TPE/TPE/2026-12-12/2026-12-26/round-trip": 1272,
+  "TPE/TPE/2026-12-12/2026-12-26/round-trip": 1228,
   "TPE/TPE/2026-12-02/2026-12-19/round-trip": 932,
   "TPE/TPE/2026-12-03/2026-12-19/round-trip": 992,
   "TPE/TPE/2026-11-21/2026-12-17/round-trip": 1017,
@@ -220,9 +220,9 @@
   "TPE/TPE/2026-12-08/2026-12-27/round-trip": 1076,
   "TPE/TPE/2026-12-15/2026-12-30/round-trip": 968,
   "TPE/TPE/2026-12-13/2026-12-27/round-trip": 1018,
-  "TPE/TPE/2026-12-13/2026-12-28/round-trip": 1018,
-  "TPE/TPE/2026-12-13/2026-12-30/round-trip": 1018,
-  "TPE/TPE/2026-12-13/2026-12-31/round-trip": 1022,
+  "TPE/TPE/2026-12-13/2026-12-28/round-trip": 974,
+  "TPE/TPE/2026-12-13/2026-12-30/round-trip": 974,
+  "TPE/TPE/2026-12-13/2026-12-31/round-trip": 974,
   "TPE/TPE/2026-12-14/2026-12-28/round-trip": 1188,
   "TPE/TPE/2026-12-14/2026-12-30/round-trip": 972,
   "TPE/TPE/2026-12-14/2026-12-29/round-trip": 1192,
@@ -244,5 +244,5 @@
   "TPE/TPE/2026-12-04/2026-12-28/round-trip": 2819,
   "TPE/TPE/2026-12-04/2026-12-31/round-trip": 2867,
   "TPE/TPE/2026-12-05/2026-12-27/round-trip": 2995,
-  "TPE/TPE/2026-12-13/2026-12-29/round-trip": 1182
+  "TPE/TPE/2026-12-13/2026-12-29/round-trip": 974
 }
