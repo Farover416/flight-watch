@@ -1,11 +1,4 @@
 {
-  "ts": "2026-12-16T14:01:04Z",
-  "links": {
-    "TPE/TPE/2026-12-17/2026-12-31/round-trip": [
-      [
-        "book",
-        "https://www.google.com/travel/flights?tfs=GhwSCjIwMjYtMTItMTcoAGoFEgNTSU5yBRIDVFBFGhwSCjIwMjYtMTItMzEoAGoFEgNUUEVyBRIDU0lOQgIBAUgBagQQARgAmAEB&hl=en-US&curr=SGD&gl=SG"
-      ]
-    ]
-  }
+  "ts": "2026-12-17T11:44:05Z",
+  "links": {}
 }
