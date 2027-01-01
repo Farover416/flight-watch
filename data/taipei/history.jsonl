@@ -260,3 +260,4 @@
 {"ts": "2026-12-31T08:03:48Z", "searches_run": 34, "searches_failed": 0, "searches_unparsed": 33, "legs_found": 0, "outbound_legs": 0, "inbound_legs": 0, "cheapest": [], "cheapest_any": []}
 {"ts": "2026-12-31T20:36:59Z", "searches_run": 34, "searches_failed": 0, "searches_unparsed": 20, "legs_found": 0, "outbound_legs": 0, "inbound_legs": 0, "cheapest": [], "cheapest_any": []}
 {"ts": "2027-01-01T08:34:45Z", "searches_run": 34, "searches_failed": 0, "searches_unparsed": 23, "legs_found": 0, "outbound_legs": 0, "inbound_legs": 0, "cheapest": [], "cheapest_any": []}
+{"ts": "2027-01-01T20:58:15Z", "searches_run": 34, "searches_failed": 0, "searches_unparsed": 28, "legs_found": 0, "outbound_legs": 0, "inbound_legs": 0, "cheapest": [], "cheapest_any": []}
